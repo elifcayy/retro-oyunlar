@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Roguelike</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #121214;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #eee;
+            font-family: sans-serif;
+        }
+        #game-container {
+            text-align: center;
+        }
+        canvas {
+            border: 2px solid #333;
+            background-color: #18181b;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .controls-hint {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="540" height="540"></canvas>
+        <div class="controls-hint">Hareket / Saldırı: Yön Tuşları veya WASD</div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
